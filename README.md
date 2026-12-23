@@ -1,9 +1,16 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Felipe Caetano, Trabalho com sistemas WMS, PostgreSQL, IA generativa e AWS">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/player-dark.svg">
+  <img src="assets/player-light.svg" width="100%" alt="Felipe Caetano, Analista de Sistemas WMS. Player de música com fotos dele como capas e as faixas rich foreva, Phantom, All Roads Lead to Rome e howdidimakeumine.">
 </picture>
 
 Trabalho com sistemas de gestão de armazém na **Kaizen Solutions**, em Goiânia: investigo problemas no código e no PostgreSQL e proponho melhorias de processo. Estou levando minha carreira para a Inteligência Artificial.
+
+<p>
+<a href="https://github.com/caetano0062?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-projetos-dark.svg"><img src="assets/capa-projetos-light.svg" width="408" alt="Projetos: APIs, lojas e painéis"></picture></a>
+<a href="https://www.linkedin.com/in/felipe-caetano-bastos-82311b225/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-trajetoria-dark.svg"><img src="assets/capa-trajetoria-light.svg" width="408" alt="Trajetória: WMS, SQL e integrações"></picture></a>
+<a href="https://open.spotify.com/search/rich%20foreva%20Trefuego"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-playlist-dark.svg"><img src="assets/capa-playlist-light.svg" width="408" alt="rich foreva: Trefuego, no Spotify"></picture></a>
+<a href="https://www.instagram.com/caetano_basto?jplx=NGJvcms5NmxwNDcz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-instagram-dark.svg"><img src="assets/capa-instagram-light.svg" width="408" alt="Instagram: @caetano_basto"></picture></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sql-dark.svg">
@@ -122,6 +129,11 @@ Clique em um cargo para ver o que fiz nele.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <img src="assets/stack-light.svg" width="100%" alt="Java, Node.js, TypeScript, NestJS, Express, JavaScript, React, Next.js, HTML, CSS, AWS, Amazon Bedrock, LLMs, prompt, PostgreSQL, TypeORM, Prisma, Winthor, Protheus, Citel.">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/letra-dark.svg">
+  <img src="assets/letra-light.svg" width="100%" alt="Mateus 6:27-30, 34. Qual de vós, por ansioso que esteja, pode acrescentar um côvado ao curso da sua vida? E por que andais ansiosos quanto ao vestuário? Considerai como crescem os lírios do campo: eles não trabalham, nem fiam. Eu, contudo, vos afirmo que nem Salomão, em toda a sua glória, se vestiu como qualquer deles. Ora, se Deus veste assim a erva do campo, que hoje existe e amanhã é lançada no forno, quanto mais a vós outros, homens de pequena fé? Portanto, não vos inquieteis com o dia de amanhã, pois o amanhã trará os seus cuidados; basta ao dia o seu próprio mal.">
 </picture>
 
 <h3>
