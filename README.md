@@ -61,10 +61,12 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 1240px) and (prefers-color-scheme: dark)" srcset="assets/cargo-metacom-cel-dark.svg"><source media="(max-width: 1240px)" srcset="assets/cargo-metacom-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cargo-metacom-dark.svg"><img src="assets/cargo-metacom-light.svg" align="middle" alt="Assistente Administrativo (Aprendiz), Metacom Telecomunicações, ago 2021 a ago 2023"></picture></summary>
+<summary><picture><source media="(max-width: 1240px) and (prefers-color-scheme: dark)" srcset="assets/cargo-metacom-cel-dark.svg"><source media="(max-width: 1240px)" srcset="assets/cargo-metacom-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cargo-metacom-dark.svg"><img src="assets/cargo-metacom-light.svg" align="middle" alt="Cadista, Metacom Telecomunicações, ago 2021 a ago 2023"></picture></summary>
 <br>
 <ul>
-<li>Cadastro de obras e produção de projetos</li>
+<li>Elaborei e executei projetos de telefonia no AutoCAD</li>
+<li>Mapeei os locais de atuação da equipe de frota para a instalação de redes telefônicas</li>
+<li>Fiz o cadastro das obras</li>
 </ul>
 </details>
 
