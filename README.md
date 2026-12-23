@@ -1,41 +1,22 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/player-dark.svg">
-  <img src="assets/player-light.svg" width="100%" alt="Felipe Caetano, Analista de Sistemas WMS. Player de música com fotos dele como capas e as faixas rich foreva, Phantom, All Roads Lead to Rome e howdidimakeumine.">
-</picture>
-
-Trabalho com sistemas de gestão de armazém na **Kaizen Solutions**, em Goiânia: investigo problemas no código e no PostgreSQL e proponho melhorias de processo. Estou levando minha carreira para a Inteligência Artificial.
-
 <p>
-<a href="https://github.com/caetano0062?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-projetos-dark.svg"><img src="assets/capa-projetos-light.svg" width="408" alt="Projetos: APIs, lojas e painéis"></picture></a>
-<a href="https://www.linkedin.com/in/felipe-caetano-bastos-82311b225/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-trajetoria-dark.svg"><img src="assets/capa-trajetoria-light.svg" width="408" alt="Trajetória: WMS, SQL e integrações"></picture></a>
-<a href="https://open.spotify.com/search/rich%20foreva%20Trefuego"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-playlist-dark.svg"><img src="assets/capa-playlist-light.svg" width="408" alt="rich foreva: Trefuego, no Spotify"></picture></a>
-<a href="https://www.instagram.com/caetano_basto?jplx=NGJvcms5NmxwNDcz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-instagram-dark.svg"><img src="assets/capa-instagram-light.svg" width="408" alt="Instagram: @caetano_basto"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/player-dark.svg"><img src="assets/player-light.svg" align="top" alt="Felipe Caetano, Analista de Sistemas WMS. Interesses: Engenheiro de Software, AI Engineer e Business Analyst. Player de música com fotos dele como capas e as faixas rich foreva, Phantom, All Roads Lead to Rome e howdidimakeumine."></picture>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sql-dark.svg">
-  <img src="assets/sql-light.svg" width="100%" alt="Cargo: Analista de Sistemas WMS. Empresa: Kaizen Solutions. Formação: Engenharia de Software, 7º período. Foco: IA generativa na AWS. Prêmio: Top 50 da Jornada Tech AWS 2026.">
-</picture>
-
-- Entre os **50 melhores premiados** da Jornada Tech AWS, imersão em IA generativa do Santander Open Academy (2026)
-- Estudando para a certificação **AWS Certified AI Practitioner** (AIF-C01)
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sobre-dark.svg"><img src="assets/sobre-light.svg" align="top" alt="Trabalho com sistemas de gestão de armazém na Kaizen Solutions, em Goiânia: investigo problemas no código e no PostgreSQL e proponho melhorias de processo. Estou levando minha carreira para a Inteligência Artificial."></picture><picture
+><source media="(prefers-color-scheme: dark)" srcset="assets/destaques-dark.svg"><img src="assets/destaques-light.svg" align="top" alt="Entre os 50 melhores premiados da Jornada Tech AWS, imersão em IA generativa do Santander Open Academy (2026). Estudando para a certificação AWS Certified AI Practitioner (AIF-C01)."></picture>
+</p>
 
 <h3>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-experiencia-dark.svg">
-  <img src="assets/titulo-experiencia-light.svg" width="360" alt="Experiência">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-experiencia-dark.svg"><img src="assets/titulo-experiencia-light.svg" align="top" alt="Experiência"></picture>
 </h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/carreira-dark.svg">
-  <img src="assets/carreira-light.svg" width="100%" alt="Linha do tempo: Metacom de 2021 a 2023, Fortbras de 2024 a 2025, Kaizen desde novembro de 2025, Jornada AWS em 2026.">
-</picture>
-
-Clique em um cargo para ver o que fiz nele.
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/carreira-dark.svg"><img src="assets/carreira-light.svg" align="top" alt="Linha do tempo: Metacom de 2021 a 2023, Fortbras de 2024 a 2025, Kaizen desde novembro de 2025, Jornada AWS em 2026. Clique em um cargo abaixo para ver o que fiz nele."></picture>
+</p>
 
 <details>
-<summary><b>Analista de Sistemas WMS</b>, Kaizen Solutions <sub>(nov 2025 até hoje)</sub></summary>
+<summary><picture><source media="(max-width: 1240px) and (prefers-color-scheme: dark)" srcset="assets/cargo-kaizen-cel-dark.svg"><source media="(max-width: 1240px)" srcset="assets/cargo-kaizen-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cargo-kaizen-dark.svg"><img src="assets/cargo-kaizen-light.svg" align="middle" alt="Analista de Sistemas WMS, Kaizen Solutions, nov 2025 até hoje"></picture></summary>
 <br>
 <p>Quando um cliente relata um problema, investigo no banco e no código. Resolvo o que está ao meu alcance e, quando o sistema precisa mudar, escrevo o ticket para o desenvolvimento com cenário, evidências e causa provável.</p>
 <p><b>Tickets que abri</b></p>
@@ -62,7 +43,7 @@ Clique em um cargo para ver o que fiz nele.
 </details>
 
 <details>
-<summary><b>Trainee em IA generativa</b>, Jornada Tech AWS, Santander Open Academy <sub>(mai a jul 2026)</sub></summary>
+<summary><picture><source media="(max-width: 1240px) and (prefers-color-scheme: dark)" srcset="assets/cargo-aws-cel-dark.svg"><source media="(max-width: 1240px)" srcset="assets/cargo-aws-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cargo-aws-dark.svg"><img src="assets/cargo-aws-light.svg" align="middle" alt="Trainee em IA generativa, Jornada Tech AWS, Santander Open Academy, mai a jul 2026"></picture></summary>
 <br>
 <ul>
 <li><b>Entre os 50 melhores participantes</b> do programa</li>
@@ -72,7 +53,7 @@ Clique em um cargo para ver o que fiz nele.
 </details>
 
 <details>
-<summary><b>Analista de TI</b>, Fortbras Autopeças <sub>(abr 2024 a nov 2025)</sub></summary>
+<summary><picture><source media="(max-width: 1240px) and (prefers-color-scheme: dark)" srcset="assets/cargo-fortbras-cel-dark.svg"><source media="(max-width: 1240px)" srcset="assets/cargo-fortbras-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cargo-fortbras-dark.svg"><img src="assets/cargo-fortbras-light.svg" align="middle" alt="Analista de TI, Fortbras Autopeças, abr 2024 a nov 2025"></picture></summary>
 <br>
 <ul>
 <li>Infraestrutura de TI e análise de programas nos ERPs Protheus, Winthor e Phoenix</li>
@@ -81,7 +62,7 @@ Clique em um cargo para ver o que fiz nele.
 </details>
 
 <details>
-<summary><b>Assistente Administrativo (Aprendiz)</b>, Metacom Telecomunicações <sub>(ago 2021 a ago 2023)</sub></summary>
+<summary><picture><source media="(max-width: 1240px) and (prefers-color-scheme: dark)" srcset="assets/cargo-metacom-cel-dark.svg"><source media="(max-width: 1240px)" srcset="assets/cargo-metacom-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cargo-metacom-dark.svg"><img src="assets/cargo-metacom-light.svg" align="middle" alt="Assistente Administrativo (Aprendiz), Metacom Telecomunicações, ago 2021 a ago 2023"></picture></summary>
 <br>
 <ul>
 <li>Cadastro de obras e produção de projetos</li>
@@ -89,7 +70,7 @@ Clique em um cargo para ver o que fiz nele.
 </details>
 
 <details>
-<summary><b>Cursos e certificados</b></summary>
+<summary><picture><source media="(max-width: 1240px) and (prefers-color-scheme: dark)" srcset="assets/cargo-cursos-cel-dark.svg"><source media="(max-width: 1240px)" srcset="assets/cargo-cursos-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cargo-cursos-dark.svg"><img src="assets/cargo-cursos-light.svg" align="middle" alt="Cursos e certificados"></picture></summary>
 <br>
 <ul>
 <li>Fundamentals of Machine Learning and Artificial Intelligence, AWS Training &amp; Certification (2026)</li>
@@ -101,46 +82,50 @@ Clique em um cargo para ver o que fiz nele.
 </details>
 
 <h3>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-projetos-dark.svg">
-  <img src="assets/titulo-projetos-light.svg" width="360" alt="Projetos">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-tecnicas-dark.svg"><img src="assets/titulo-tecnicas-light.svg" align="top" alt="Técnicas e tecnologias"></picture>
 </h3>
 
 <p>
-<a href="https://github.com/caetano0062/NodeAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/NodeAPI-dark.svg"><img src="assets/NodeAPI-light.svg" width="408" alt="NodeAPI: API REST de usuários e produtos, com login por JWT, migrations e seeds. TypeScript, Express, TypeORM, PostgreSQL."></picture></a>
-<a href="https://github.com/caetano0062/CinemaAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/CinemaAPI-dark.svg"><img src="assets/CinemaAPI-light.svg" width="408" alt="CinemaAPI: API de cinema: filmes, salas, sessões, ingressos e pedidos, documentada com Swagger. NestJS, Prisma, PostgreSQL."></picture></a>
-<a href="https://github.com/caetano0062/WebShop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/WebShop-dark.svg"><img src="assets/WebShop-light.svg" width="408" alt="WebShop: Loja virtual com catálogo, busca, página de produto e carrinho. Next.js, React."></picture></a>
-<a href="https://github.com/caetano0062/Cinema_ADM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/Cinema_ADM-dark.svg"><img src="assets/Cinema_ADM-light.svg" width="408" alt="Cinema_ADM: Painel de cinema: filmes, salas, sessões e venda de ingressos. JavaScript, HTML."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tecnica-sql-dark.svg"><img src="assets/tecnica-sql-light.svg" align="top" alt="SQL e PostgreSQL: Relatórios sob medida, análise de erros no banco e triggers."></picture><picture
+><source media="(prefers-color-scheme: dark)" srcset="assets/tecnica-wms-dark.svg"><img src="assets/tecnica-wms-light.svg" align="top" alt="Processos de WMS: Recebimento, separação, expedição, crossdocking e inventário."></picture><picture
+><source media="(prefers-color-scheme: dark)" srcset="assets/tecnica-integracoes-dark.svg"><img src="assets/tecnica-integracoes-light.svg" align="top" alt="Integrações ERP e WMS: Consultas de integração, status de pedidos e divergências de dados."></picture><picture
+><source media="(prefers-color-scheme: dark)" srcset="assets/tecnica-ia-dark.svg"><img src="assets/tecnica-ia-light.svg" align="top" alt="IA generativa e AWS: Amazon Bedrock, EC2, LLMs e engenharia de prompt."></picture>
 </p>
 
 <p>
-<a href="https://web-shop-coral.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botao-webshop-dark.svg"><img src="assets/botao-webshop-light.svg" width="170" alt="Abrir a WebShop"></picture></a>
-<a href="https://cinema-adm.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botao-cinema-dark.svg"><img src="assets/botao-cinema-light.svg" width="204" alt="Abrir o Cinema_ADM"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" align="top" alt="PostgreSQL, SQL, Winthor, Protheus, Citel, Phoenix, Jaspersoft, AWS, Amazon Bedrock, EC2, LLMs, prompt, Java, JavaScript, TypeScript, Node.js, NestJS, Express, React, Next.js, HTML, CSS, TypeORM, Prisma."></picture>
 </p>
 
 <h3>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-tecnologias-dark.svg">
-  <img src="assets/titulo-tecnologias-light.svg" width="360" alt="Tecnologias">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-projetos-dark.svg"><img src="assets/titulo-projetos-light.svg" align="top" alt="Projetos"></picture>
 </h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Java, Node.js, TypeScript, NestJS, Express, JavaScript, React, Next.js, HTML, CSS, AWS, Amazon Bedrock, LLMs, prompt, PostgreSQL, TypeORM, Prisma, Winthor, Protheus, Citel.">
-</picture>
+<p>
+<a href="https://github.com/caetano0062/NodeAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/NodeAPI-dark.svg"><img src="assets/NodeAPI-light.svg" align="top" alt="NodeAPI: API REST de usuários e produtos, com login por JWT, migrations e seeds. TypeScript, Express, TypeORM, PostgreSQL."></picture></a><a
+href="https://github.com/caetano0062/CinemaAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/CinemaAPI-dark.svg"><img src="assets/CinemaAPI-light.svg" align="top" alt="CinemaAPI: API de cinema: filmes, salas, sessões, ingressos e pedidos, documentada com Swagger. NestJS, Prisma, PostgreSQL."></picture></a><a
+href="https://github.com/caetano0062/WebShop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/WebShop-dark.svg"><img src="assets/WebShop-light.svg" align="top" alt="WebShop: Loja virtual com catálogo, busca, página de produto e carrinho. Next.js, React."></picture></a><a
+href="https://github.com/caetano0062/Cinema_ADM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/Cinema_ADM-dark.svg"><img src="assets/Cinema_ADM-light.svg" align="top" alt="Cinema_ADM: Painel de cinema: filmes, salas, sessões e venda de ingressos. JavaScript, HTML."></picture></a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/letra-dark.svg">
-  <img src="assets/letra-light.svg" width="100%" alt="Mateus 6:27-30, 34. Qual de vós, por ansioso que esteja, pode acrescentar um côvado ao curso da sua vida? E por que andais ansiosos quanto ao vestuário? Considerai como crescem os lírios do campo: eles não trabalham, nem fiam. Eu, contudo, vos afirmo que nem Salomão, em toda a sua glória, se vestiu como qualquer deles. Ora, se Deus veste assim a erva do campo, que hoje existe e amanhã é lançada no forno, quanto mais a vós outros, homens de pequena fé? Portanto, não vos inquieteis com o dia de amanhã, pois o amanhã trará os seus cuidados; basta ao dia o seu próprio mal.">
-</picture>
+<p>
+<a href="https://web-shop-coral.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botao-webshop-dark.svg"><img src="assets/botao-webshop-light.svg" align="top" alt="Abrir a WebShop"></picture></a><a
+href="https://cinema-adm.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botao-cinema-dark.svg"><img src="assets/botao-cinema-light.svg" align="top" alt="Abrir o Cinema_ADM"></picture></a>
+</p>
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sql-dark.svg"><img src="assets/sql-light.svg" align="top" alt="Cargo: Analista de Sistemas WMS. Empresa: Kaizen Solutions. Formação: Engenharia de Software, 7º período. Foco: IA generativa na AWS. Prêmio: Top 50 da Jornada Tech AWS 2026."></picture>
+</p>
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/letra-dark.svg"><img src="assets/letra-light.svg" align="top" alt="Mateus 6:27-30, 34. Qual de vós, por ansioso que esteja, pode acrescentar um côvado ao curso da sua vida? E por que andais ansiosos quanto ao vestuário? Considerai como crescem os lírios do campo: eles não trabalham, nem fiam. Eu, contudo, vos afirmo que nem Salomão, em toda a sua glória, se vestiu como qualquer deles. Ora, se Deus veste assim a erva do campo, que hoje existe e amanhã é lançada no forno, quanto mais a vós outros, homens de pequena fé? Portanto, não vos inquieteis com o dia de amanhã, pois o amanhã trará os seus cuidados; basta ao dia o seu próprio mal."></picture>
+</p>
 
 <h3>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-contato-dark.svg">
-  <img src="assets/titulo-contato-light.svg" width="360" alt="Contato">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-contato-dark.svg"><img src="assets/titulo-contato-light.svg" align="top" alt="Contato"></picture>
 </h3>
 
-<a href="https://www.linkedin.com/in/felipe-caetano-bastos-82311b225/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botao-linkedin-dark.svg"><img src="assets/botao-linkedin-light.svg" width="240" alt="Falar comigo no LinkedIn"></picture></a>
+<p>
+<a href="https://www.linkedin.com/in/felipe-caetano-bastos-82311b225/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-linkedin-dark.svg"><img src="assets/capa-linkedin-light.svg" align="top" alt="LinkedIn: Fale comigo por lá"></picture></a><a
+href="https://www.instagram.com/caetano_basto?jplx=NGJvcms5NmxwNDcz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-instagram-dark.svg"><img src="assets/capa-instagram-light.svg" align="top" alt="Instagram: @caetano_basto"></picture></a><a
+href="https://open.spotify.com/search/rich%20foreva%20Trefuego"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-playlist-dark.svg"><img src="assets/capa-playlist-light.svg" align="top" alt="rich foreva: Trefuego, no Spotify"></picture></a>
+</p>
