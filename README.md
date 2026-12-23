@@ -13,7 +13,12 @@ Trabalho com sistemas de gestão de armazém na **Kaizen Solutions**, em Goiâni
 - Entre os **50 melhores premiados** da Jornada Tech AWS, imersão em IA generativa do Santander Open Academy (2026)
 - Estudando para a certificação **AWS Certified AI Practitioner** (AIF-C01)
 
-## Experiência
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-experiencia-dark.svg">
+  <img src="assets/titulo-experiencia-light.svg" width="360" alt="Experiência">
+</picture>
+</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/carreira-dark.svg">
@@ -88,60 +93,42 @@ Clique em um cargo para ver o que fiz nele.
 </ul>
 </details>
 
-## Projetos
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-projetos-dark.svg">
+  <img src="assets/titulo-projetos-light.svg" width="360" alt="Projetos">
+</picture>
+</h3>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/NodeAPI-dark.svg">
-  <img src="assets/NodeAPI-light.svg" width="100%" alt="NodeAPI: POST /login, GET /products, PUT /products/:id, DELETE /users/:id">
-</picture>
-<h3><a href="https://github.com/caetano0062/NodeAPI">NodeAPI</a></h3>
-<p>API REST de usuários e produtos, com login por JWT, migrations e seeds.</p>
-<p><sub>TypeScript, Express, TypeORM, PostgreSQL</sub></p>
-</td>
-<td width="50%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/CinemaAPI-dark.svg">
-  <img src="assets/CinemaAPI-light.svg" width="100%" alt="CinemaAPI: GET /filmes, POST /sessoes, POST /ingressos, GET /pedidos">
-</picture>
-<h3><a href="https://github.com/caetano0062/CinemaAPI">CinemaAPI</a></h3>
-<p>API de cinema: filmes, salas, sessões, ingressos e pedidos, documentada com Swagger.</p>
-<p><sub>NestJS, Prisma, PostgreSQL</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/WebShop-dark.svg">
-  <img src="assets/WebShop-light.svg" width="100%" alt="WebShop: /produtos, /produtos/[id], /carrinho, /sobre">
-</picture>
-<h3><a href="https://github.com/caetano0062/WebShop">WebShop</a></h3>
-<p>Loja virtual com catálogo, busca, página de produto e carrinho.</p>
-<p><sub>Next.js, React</sub></p>
-<p><a href="https://web-shop-coral.vercel.app">Abrir o site</a></p>
-</td>
-<td width="50%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/Cinema_ADM-dark.svg">
-  <img src="assets/Cinema_ADM-light.svg" width="100%" alt="Cinema_ADM: cadastro-filmes, cadastro-salas, sessoes, venda-ingressos">
-</picture>
-<h3><a href="https://github.com/caetano0062/Cinema_ADM">Cinema_ADM</a></h3>
-<p>Painel de cinema: filmes, salas, sessões e venda de ingressos.</p>
-<p><sub>JavaScript, HTML</sub></p>
-<p><a href="https://cinema-adm.vercel.app">Abrir o site</a></p>
-</td>
-</tr>
-</table>
+<p>
+<a href="https://github.com/caetano0062/NodeAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/NodeAPI-dark.svg"><img src="assets/NodeAPI-light.svg" width="408" alt="NodeAPI: API REST de usuários e produtos, com login por JWT, migrations e seeds. TypeScript, Express, TypeORM, PostgreSQL."></picture></a>
+<a href="https://github.com/caetano0062/CinemaAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/CinemaAPI-dark.svg"><img src="assets/CinemaAPI-light.svg" width="408" alt="CinemaAPI: API de cinema: filmes, salas, sessões, ingressos e pedidos, documentada com Swagger. NestJS, Prisma, PostgreSQL."></picture></a>
+<a href="https://github.com/caetano0062/WebShop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/WebShop-dark.svg"><img src="assets/WebShop-light.svg" width="408" alt="WebShop: Loja virtual com catálogo, busca, página de produto e carrinho. Next.js, React."></picture></a>
+<a href="https://github.com/caetano0062/Cinema_ADM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/Cinema_ADM-dark.svg"><img src="assets/Cinema_ADM-light.svg" width="408" alt="Cinema_ADM: Painel de cinema: filmes, salas, sessões e venda de ingressos. JavaScript, HTML."></picture></a>
+</p>
 
-## Tecnologias
+<p>
+<a href="https://web-shop-coral.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botao-webshop-dark.svg"><img src="assets/botao-webshop-light.svg" width="170" alt="Abrir a WebShop"></picture></a>
+<a href="https://cinema-adm.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botao-cinema-dark.svg"><img src="assets/botao-cinema-light.svg" width="204" alt="Abrir o Cinema_ADM"></picture></a>
+</p>
+
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-tecnologias-dark.svg">
+  <img src="assets/titulo-tecnologias-light.svg" width="360" alt="Tecnologias">
+</picture>
+</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <img src="assets/stack-light.svg" width="100%" alt="Java, Node.js, TypeScript, NestJS, Express, JavaScript, React, Next.js, HTML, CSS, AWS, Amazon Bedrock, LLMs, prompt, PostgreSQL, TypeORM, Prisma, Winthor, Protheus, Citel.">
 </picture>
 
-## Contato
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-contato-dark.svg">
+  <img src="assets/titulo-contato-light.svg" width="360" alt="Contato">
+</picture>
+</h3>
 
-[LinkedIn](https://www.linkedin.com/in/felipe-caetano-bastos-82311b225/)
+<a href="https://www.linkedin.com/in/felipe-caetano-bastos-82311b225/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botao-linkedin-dark.svg"><img src="assets/botao-linkedin-light.svg" width="240" alt="Falar comigo no LinkedIn"></picture></a>
