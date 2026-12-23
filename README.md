@@ -3,7 +3,7 @@
 </p>
 
 <p>
-<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/apresentacao-cel-dark.svg"><source media="(max-width: 767px)" srcset="assets/apresentacao-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/apresentacao-dark.svg"><img src="assets/apresentacao-light.svg" align="top" alt="Trabalho com sistemas de gestão de armazém na Kaizen Solutions, em Goiânia: investigo problemas no código e no PostgreSQL e proponho melhorias. Estou levando minha carreira para a Inteligência Artificial. Entre os 50 melhores da Jornada Tech AWS, imersão em IA generativa do Santander Open Academy (2026). Estudando para a certificação AWS Certified AI Practitioner (AIF-C01)."></picture>
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/apresentacao-cel-dark.svg"><source media="(max-width: 767px)" srcset="assets/apresentacao-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/apresentacao-dark.svg"><img src="assets/apresentacao-light.svg" align="top" alt="Sou formando em Engenharia de Software e Analista de Sistemas WMS na Kaizen Solutions, em Goiânia. Meu trabalho é achar a causa dos problemas: leio o código, investigo o PostgreSQL e proponho melhorias. Comecei como cadista em telefonia, passei pela área de TI e hoje atuo entre a tecnologia e a logística, com regras de negócio, integrações entre ERP e WMS e processos de armazém. Quero crescer em computação em nuvem, dados e Inteligência Artificial, unindo o que já sei de SQL, sistemas e negócio para criar soluções que resolvam problemas reais. Fora do trabalho, crio projetos com Node.js, React e TypeScript, e estudo inglês."></picture>
 </p>
 
 <h3>
@@ -44,11 +44,39 @@
 <details>
 <summary><picture><source media="(max-width: 1240px) and (prefers-color-scheme: dark)" srcset="assets/cargo-aws-cel-dark.svg"><source media="(max-width: 1240px)" srcset="assets/cargo-aws-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cargo-aws-dark.svg"><img src="assets/cargo-aws-light.svg" align="middle" alt="Trainee em IA generativa, Jornada Tech AWS, Santander Open Academy, mai a jul 2026"></picture></summary>
 <br>
+<p>O <b>Santander Jornada Tech AWS</b> é um programa gratuito de formação em tecnologia do Santander com a Amazon Web Services. Ofereceu 50.000 bolsas para todo o Brasil, com duas trilhas on-line: IA generativa e computação em nuvem. Eu fiz a de <b>IA generativa</b>.</p>
+<p><b>Como funcionou</b></p>
+<ul>
+<li><b>Seleção:</b> inscrição com teste de conhecimentos</li>
+<li><b>Curso:</b> cerca de dois meses de aulas on-line, com avaliação no final</li>
+<li><b>Certificação:</b> os 50 participantes com melhor desempenho ganharam a prova oficial da AWS</li>
+</ul>
+<p><b>Meu resultado</b></p>
 <ul>
 <li><b>Entre os 50 melhores participantes</b> do programa</li>
+</ul>
+<p><b>Tópicos de IA generativa</b></p>
+<ul>
+<li>O que é IA generativa e como ela surgiu</li>
+<li>Como as máquinas são treinadas para aprender</li>
+<li>Serviços e ferramentas de IA da AWS e seus benefícios</li>
+<li>Bootcamp com as soluções de IA generativa da AWS</li>
+<li>Preparação para a certificação AWS Certified AI Practitioner (AIF-C01)</li>
+</ul>
+<p><b>Tópicos de nuvem</b></p>
+<p>Também concluí o curso AWS Cloud Practitioner Essentials, sobre os fundamentos da nuvem:</p>
+<ul>
+<li>Computação com Amazon EC2 e armazenamento com Amazon S3</li>
+<li>Identidade e acesso com IAM</li>
+<li>Monitoramento com CloudWatch e balanceamento de carga</li>
+<li>Arquitetura, migração de dados e nuvem híbrida</li>
+</ul>
+<p><b>O que coloquei em prática</b></p>
+<ul>
 <li>Aplicações web próprias em EC2, comparando modelos do Amazon Bedrock por tempo e qualidade de resposta</li>
 <li>Estudo de arquiteturas com Lambda, SQS, EventBridge, CloudWatch, X-Ray, Auto Scaling, IAM e VPC</li>
 </ul>
+<p><a href="https://app.santanderopenacademy.com/pt-BR/program/santander-jornada-tech-aws">Conhecer o programa</a></p>
 </details>
 
 <details>
