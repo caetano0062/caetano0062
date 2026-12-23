@@ -71,11 +71,24 @@
 <details>
 <summary><picture><source media="(max-width: 1240px) and (prefers-color-scheme: dark)" srcset="assets/cargo-cursos-cel-dark.svg"><source media="(max-width: 1240px)" srcset="assets/cargo-cursos-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cargo-cursos-dark.svg"><img src="assets/cargo-cursos-light.svg" align="middle" alt="Cursos e certificados"></picture></summary>
 <br>
+<table>
+<tr><th align="left">Curso</th><th align="left">Emitido por</th><th align="left">Credencial</th></tr>
+<tr><td>AWS Cloud Practitioner Essentials</td><td>TIDWIT, jun 2026</td><td><a href="https://awstreinabrasil.ontidwit.com/badge?id=b916be10-5707-4331-b33d-40316e97fe3d">Ver credencial</a></td></tr>
+<tr><td>AWS GenAI Fundamentals</td><td>TIDWIT, abr 2026</td><td><a href="https://awstreinabrasil.ontidwit.com/badge?id=2675477b-78ee-4938-a9d7-c9783ad5a1ad">Ver credencial</a></td></tr>
+<tr><td>AWS AI Fundamentals</td><td>TIDWIT, jun 2026</td><td><a href="https://awstreinabrasil.ontidwit.com/badge?id=efd66f38-5bc6-4b49-96fc-ebe497405cec">Ver credencial</a></td></tr>
+<tr><td>AWS Cloud Fundamentals</td><td>TIDWIT, abr 2026</td><td><a href="https://awstreinabrasil.ontidwit.com/badge?id=f73b00d6-9e22-4cd0-b231-82b9512ae805">Ver credencial</a></td></tr>
+<tr><td>IA sem Limites</td><td>TIDWIT, jun 2026</td><td><a href="https://awstreinabrasil.ontidwit.com/badge?id=c6841ec2-8940-44be-a4b3-495fc5abdd25">Ver credencial</a></td></tr>
+<tr><td>A era dos Agentes de IA</td><td>TIDWIT, jun 2026</td><td><a href="https://awstreinabrasil.ontidwit.com/badge?id=da677a5d-8244-486d-ad53-d5f6f738904a">Ver credencial</a></td></tr>
+<tr><td>Como se destacar como dev JR na sua equipe</td><td>TIDWIT, mai 2026</td><td><a href="https://awstreinabrasil.ontidwit.com/badge?id=6ad1ee9b-9eb6-4951-b2b4-9f03348bcdee">Ver credencial</a></td></tr>
+<tr><td>Descomplicando WMS, Masterclass</td><td>Kaizen Solutions, jan 2026</td><td><a href="https://kaizensolutions.trainercentralsite.com/credential-validation?credentialId=OKL3GHI6IQVNO">Ver credencial</a></td></tr>
+</table>
+<p><b>Outros cursos</b></p>
 <ul>
 <li>Fundamentals of Machine Learning and Artificial Intelligence, AWS Training &amp; Certification (2026)</li>
-<li>AWS Cloud Practitioner Essentials e AWS GenAI Fundamentals, TIDWIT (2026)</li>
-<li>Gen AI AWS, IA sem Limites, IA Fundamentals e A era dos Agentes IA, TIDWIT</li>
-<li>PostgreSQL</li>
+<li>PostgreSQL, Alura, realizado em empresa</li>
+<li>PostgreSQL: Views, Sub-consultas e Funções, Alura, realizado em empresa</li>
+<li>HTML5, OneBitCode (jun 2025), credencial 360099</li>
+<li>CSS3, OneBitCode (jul 2025), credencial 360096</li>
 <li>British Council English Online, em curso</li>
 </ul>
 </details>
