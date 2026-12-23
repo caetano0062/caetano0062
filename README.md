@@ -17,26 +17,68 @@
 <details>
 <summary><picture><source media="(max-width: 1240px) and (prefers-color-scheme: dark)" srcset="assets/cargo-kaizen-cel-dark.svg"><source media="(max-width: 1240px)" srcset="assets/cargo-kaizen-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cargo-kaizen-dark.svg"><img src="assets/cargo-kaizen-light.svg" align="middle" alt="Analista de Sistemas WMS, Kaizen Solutions, nov 2025 até hoje"></picture></summary>
 <br>
-<p>Quando um cliente relata um problema, investigo no banco e no código. Resolvo o que está ao meu alcance e, quando o sistema precisa mudar, escrevo o ticket para o desenvolvimento com cenário, evidências e causa provável.</p>
-<p><b>Tickets que abri</b></p>
+<p>Sou o elo entre o cliente, a operação do armazém e o desenvolvimento. Trabalho com <b>integrações entre ERP e WMS</b>, banco de dados e regras de negócio. Quando algo para, investigo no banco e no código, resolvo o que está ao meu alcance e, quando o sistema precisa mudar, escrevo o ticket com cenário, evidências e causa provável. Já são <b>mais de 50 tickets</b> entre os que abri e os que atendi.</p>
+<p><b>O que eu faço</b></p>
+<ul>
+<li><b>Investigação de erros:</b> pedidos, cargas, estoque, conferência e inventário</li>
+<li><b>Relatórios em SQL:</b> crio e altero consultas conforme a necessidade de cada cliente</li>
+<li><b>Regras e parâmetros:</b> explico o processo, confiro a configuração e oriento o fluxo correto</li>
+<li><b>Atualização de versão:</b> testo em contingência e depois passo para produção</li>
+<li><b>Melhorias:</b> transformo dificuldades repetidas dos clientes em propostas para o produto</li>
+</ul>
+<p><b>Integrações entre ERP e WMS</b></p>
+<ul>
+<li><b>Do ERP para o WMS:</b> acompanho a chegada de produtos, pedidos, cargas, notas e preços</li>
+<li><b>Do WMS para o ERP:</b> verifico o retorno da separação e da conferência, que libera o faturamento, e o envio do inventário</li>
+<li><b>Ajustes:</b> altero as consultas SQL da integração para trazer só o que o cliente precisa</li>
+<li><b>Diagnóstico:</b> comparo os dados dos dois sistemas e leio o código da integração para achar onde a informação se perdeu</li>
+</ul>
+<p><b>Com o que trabalho</b></p>
+<ul>
+<li><b>Banco de dados:</b> PostgreSQL</li>
+<li><b>Código:</b> leitura de Java, no servidor e nas integrações, e de TypeScript, na interface</li>
+<li><b>ERPs:</b> integrações com Winthor e Sankhya</li>
+<li><b>Processos do armazém:</b> recebimento, conferência, endereçamento, crossdocking, reposição, separação, expedição, inventário e auditoria</li>
+<li><b>Atendimento:</b> Zoho Desk e chat</li>
+<li><b>IA:</b> apoio na leitura do código e na análise dos casos</li>
+</ul>
+<p><b>Como faço uma análise</b></p>
+<ol>
+<li>Entendo o relato e separo um exemplo real: pedido, carga ou produto</li>
+<li>Confiro a versão e os parâmetros do cliente</li>
+<li>Consulto o banco e comparo com o que está no ERP</li>
+<li>Leio o código daquela rotina para achar onde o comportamento muda</li>
+<li>Reproduzo o cenário para confirmar a causa</li>
+<li>Resolvo ou abro o ticket com o passo a passo, o esperado, o obtido, as evidências e uma sugestão de correção</li>
+<li>Acompanho até a entrega e peço a validação do cliente</li>
+</ol>
+<p><b>Problemas que investiguei</b></p>
 <table>
 <tr><th align="left" width="50%">Problema</th><th align="left" width="50%">O que eu fiz</th></tr>
-<tr><td valign="top">Pedidos constavam como enviados ao ERP sem o ERP ter concluído, e isso bloqueava o faturamento.</td><td valign="top">Rastreei a causa provável: o pedido era marcado como enviado antes da confirmação do ERP.</td></tr>
-<tr><td valign="top">Peso e volume absurdos vindos do ERP estouravam um campo do banco e paravam a tela de expedição.</td><td valign="top">Encontrei o estouro, propus limites para os valores e ativei um trigger no PostgreSQL até a correção definitiva.</td></tr>
-<tr><td valign="top">Uma carga inteira ficava sem mapa de separação por causa de estoque vencido, sem nenhum aviso.</td><td valign="top">Propus um parâmetro opcional e uma mensagem de erro clara.</td></tr>
+<tr><td valign="top">Pedidos constavam como enviados ao ERP sem o ERP ter concluído, e isso bloqueava o faturamento.</td><td valign="top">Rastreei a causa provável no código: o pedido era marcado como enviado antes da confirmação do ERP. Sugeri marcar só depois e reprocessar os que ficaram presos.</td></tr>
+<tr><td valign="top">Peso e volume absurdos vindos do ERP estouravam um campo do banco e paravam a tela de expedição.</td><td valign="top">Encontrei o estouro, propus limites para os valores e ativei um trigger no PostgreSQL até a correção definitiva, que já foi desenvolvida.</td></tr>
+<tr><td valign="top">Um pedido alterado no ERP depois de integrado não gerava mapa de separação.</td><td valign="top">Comparei o pedido nos dois sistemas e vi que os itens eram atualizados, mas o total do cabeçalho não.</td></tr>
+<tr><td valign="top">O endereçamento de crossdocking falhava quando a identificação de um palete era reaproveitada.</td><td valign="top">Reproduzi o erro do início ao fim, apontei a causa e gravei um vídeo como evidência. Já foi corrigido.</td></tr>
+<tr><td valign="top">Conferências antigas eram finalizadas, mas o percentual não atualizava no painel.</td><td valign="top">Descobri que a busca usava a data de geração e propus usar a data de finalização. Já foi corrigido.</td></tr>
+<tr><td valign="top">Uma carga inteira ficava sem mapa de separação por causa de estoque vencido, sem nenhum aviso.</td><td valign="top">Propus um parâmetro opcional e uma mensagem de erro clara, com o endereço e a validade.</td></tr>
+<tr><td valign="top">O preço de um produto não atualizava quando o valor já tinha existido antes.</td><td valign="top">Identifiquei a regra que só considerava o registro mais recente e levei o caso ao desenvolvimento.</td></tr>
 <tr><td valign="top">Ao cancelar um armazenamento, o estoque sumia do endereço no sistema, mas a mercadoria continuava lá.</td><td valign="top">Propus gerar uma ordem de movimentação de retorno.</td></tr>
-<tr><td valign="top">O endereçamento de crossdocking falhava quando a identificação de um palete era reaproveitada.</td><td valign="top">Reproduzi o erro e gravei um vídeo como evidência.</td></tr>
 </table>
 <p><b>O que resolvi direto</b></p>
 <ul>
-<li>Relatórios em SQL sob medida: recebimento, controle de lote, cortes, reposição e ocupação de paletes</li>
-<li>Consultas de integração com o ERP, para trazer só produtos de revenda e sem itens de nota repetidos</li>
+<li>Relatórios sob medida: recebimento, entrada e armazenamento, produtividade, controle de lote, validade, cortes, reposição e ocupação de paletes</li>
+<li>Filtro por filial em todos os relatórios de um cliente</li>
+<li>Integração trazendo só produtos de revenda, sem itens de consumo que atrapalhavam o inventário</li>
+<li>Itens que entravam na nota errada quando duas notas tinham o mesmo número</li>
 <li>Chegada de pedidos que parava de tempos em tempos, estabilizada com reinício automático</li>
 </ul>
 <p><b>Melhorias que propus</b></p>
 <ul>
-<li>Exportação para Excel e ordenação de colunas no gerador de relatórios</li>
 <li>Aviso de erro com link direto para a tela de correção</li>
+<li>Mensagem que diz ao cliente como resolver um pedido que está em outra carga, sem precisar do suporte</li>
+<li>Exportação para Excel e ordenação de colunas no gerador de relatórios</li>
+<li>Seleção de várias etiquetas de uma vez para reimprimir</li>
+<li>Tela para o cliente limpar a fila de impressão com erro</li>
 <li>Registro de quem desligou um serviço automático</li>
 </ul>
 </details>
