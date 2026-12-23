@@ -17,7 +17,7 @@
 <details>
 <summary><picture><source media="(max-width: 1240px) and (prefers-color-scheme: dark)" srcset="assets/cargo-kaizen-cel-dark.svg"><source media="(max-width: 1240px)" srcset="assets/cargo-kaizen-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cargo-kaizen-dark.svg"><img src="assets/cargo-kaizen-light.svg" align="middle" alt="Analista de Sistemas WMS, Kaizen Solutions, nov 2025 até hoje"></picture></summary>
 <br>
-<p>Sou o elo entre o cliente, a operação do armazém e o desenvolvimento. Trabalho com <b>integrações entre ERP e WMS</b>, banco de dados e regras de negócio. Quando algo para, investigo no banco e no código, resolvo o que está ao meu alcance e, quando o sistema precisa mudar, escrevo o ticket com cenário, evidências e causa provável. Já são <b>mais de 50 tickets</b> entre os que abri e os que atendi.</p>
+<p>Sou o elo entre o cliente, a operação do armazém e o desenvolvimento. Trabalho com <b>integrações entre ERP e WMS</b>, banco de dados e regras de negócio. Quando algo para, investigo no banco e no código, resolvo o que está ao meu alcance e, quando o sistema precisa mudar, escrevo o ticket com cenário, evidências e causa provável.</p>
 <p><b>O que eu faço</b></p>
 <ul>
 <li><b>Investigação de erros:</b> pedidos, cargas, estoque, conferência e inventário</li>
