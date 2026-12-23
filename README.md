@@ -1,10 +1,9 @@
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/player-dark.svg"><img src="assets/player-light.svg" align="top" alt="Felipe Caetano, Analista de Sistemas WMS. Interesses: Engenheiro de Software, AI Engineer e Business Analyst. Player de música com fotos dele como capas e as faixas rich foreva, Phantom, All Roads Lead to Rome e howdidimakeumine."></picture>
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/player-cel-dark.svg"><source media="(max-width: 767px)" srcset="assets/player-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/player-dark.svg"><img src="assets/player-light.svg" align="top" alt="Felipe Caetano, Analista de Sistemas WMS. Interesses: Engenheiro de Software, AI Engineer e Business Analyst. Player de música com fotos dele como capas e as faixas rich foreva, Phantom, All Roads Lead to Rome e howdidimakeumine."></picture>
 </p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sobre-dark.svg"><img src="assets/sobre-light.svg" align="top" alt="Trabalho com sistemas de gestão de armazém na Kaizen Solutions, em Goiânia: investigo problemas no código e no PostgreSQL e proponho melhorias de processo. Estou levando minha carreira para a Inteligência Artificial."></picture><picture
-><source media="(prefers-color-scheme: dark)" srcset="assets/destaques-dark.svg"><img src="assets/destaques-light.svg" align="top" alt="Entre os 50 melhores premiados da Jornada Tech AWS, imersão em IA generativa do Santander Open Academy (2026). Estudando para a certificação AWS Certified AI Practitioner (AIF-C01)."></picture>
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/apresentacao-cel-dark.svg"><source media="(max-width: 767px)" srcset="assets/apresentacao-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/apresentacao-dark.svg"><img src="assets/apresentacao-light.svg" align="top" alt="Trabalho com sistemas de gestão de armazém na Kaizen Solutions, em Goiânia: investigo problemas no código e no PostgreSQL e proponho melhorias. Estou levando minha carreira para a Inteligência Artificial. Entre os 50 melhores da Jornada Tech AWS, imersão em IA generativa do Santander Open Academy (2026). Estudando para a certificação AWS Certified AI Practitioner (AIF-C01)."></picture>
 </p>
 
 <h3>
@@ -12,7 +11,7 @@
 </h3>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/carreira-dark.svg"><img src="assets/carreira-light.svg" align="top" alt="Linha do tempo: Metacom de 2021 a 2023, Fortbras de 2024 a 2025, Kaizen desde novembro de 2025, Jornada AWS em 2026. Clique em um cargo abaixo para ver o que fiz nele."></picture>
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/carreira-cel-dark.svg"><source media="(max-width: 767px)" srcset="assets/carreira-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/carreira-dark.svg"><img src="assets/carreira-light.svg" align="top" alt="Linha do tempo: Metacom de 2021 a 2023, Fortbras de 2024 a 2025, Kaizen desde novembro de 2025, Jornada AWS em 2026. Clique em um cargo abaixo para ver o que fiz nele."></picture>
 </p>
 
 <details>
@@ -93,7 +92,7 @@
 </p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" align="top" alt="PostgreSQL, SQL, Winthor, Protheus, Citel, Phoenix, Jaspersoft, AWS, Amazon Bedrock, EC2, LLMs, prompt, Java, JavaScript, TypeScript, Node.js, NestJS, Express, React, Next.js, HTML, CSS, TypeORM, Prisma."></picture>
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/stack-cel-dark.svg"><source media="(max-width: 767px)" srcset="assets/stack-cel-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" align="top" alt="PostgreSQL, SQL, Winthor, Protheus, Citel, Phoenix, Jaspersoft, AWS, Amazon Bedrock, EC2, LLMs, prompt, Java, JavaScript, TypeScript, Node.js, NestJS, Express, React, Next.js, HTML, CSS, TypeORM, Prisma."></picture>
 </p>
 
 <h3>
@@ -113,11 +112,8 @@ href="https://cinema-adm.vercel.app"><picture><source media="(prefers-color-sche
 </p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sql-dark.svg"><img src="assets/sql-light.svg" align="top" alt="Cargo: Analista de Sistemas WMS. Empresa: Kaizen Solutions. Formação: Engenharia de Software, 7º período. Foco: IA generativa na AWS. Prêmio: Top 50 da Jornada Tech AWS 2026."></picture>
-</p>
-
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/letra-dark.svg"><img src="assets/letra-light.svg" align="top" alt="Mateus 6:27-30, 34. Qual de vós, por ansioso que esteja, pode acrescentar um côvado ao curso da sua vida? E por que andais ansiosos quanto ao vestuário? Considerai como crescem os lírios do campo: eles não trabalham, nem fiam. Eu, contudo, vos afirmo que nem Salomão, em toda a sua glória, se vestiu como qualquer deles. Ora, se Deus veste assim a erva do campo, que hoje existe e amanhã é lançada no forno, quanto mais a vós outros, homens de pequena fé? Portanto, não vos inquieteis com o dia de amanhã, pois o amanhã trará os seus cuidados; basta ao dia o seu próprio mal."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sql-dark.svg"><img src="assets/sql-light.svg" align="top" alt="Cargo: Analista de Sistemas WMS. Empresa: Kaizen Solutions. Formação: Engenharia de Software, 7º período. Foco: IA generativa na AWS. Prêmio: Top 50 da Jornada Tech AWS 2026."></picture><picture
+><source media="(prefers-color-scheme: dark)" srcset="assets/letra-dark.svg"><img src="assets/letra-light.svg" align="top" alt="Mateus 6:27-30, 34. Qual de vós, por ansioso que esteja, pode acrescentar um côvado ao curso da sua vida? E por que andais ansiosos quanto ao vestuário? Considerai como crescem os lírios do campo: eles não trabalham, nem fiam. Eu, contudo, vos afirmo que nem Salomão, em toda a sua glória, se vestiu como qualquer deles. Ora, se Deus veste assim a erva do campo, que hoje existe e amanhã é lançada no forno, quanto mais a vós outros, homens de pequena fé? Portanto, não vos inquieteis com o dia de amanhã, pois o amanhã trará os seus cuidados; basta ao dia o seu próprio mal."></picture>
 </p>
 
 <h3>
