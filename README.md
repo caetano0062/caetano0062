@@ -206,7 +206,7 @@ href="https://cinema-adm.vercel.app"><picture><source media="(prefers-color-sche
 </h3>
 
 <p>
-<a href="https://www.linkedin.com/in/felipe-caetano-bastos-82311b225/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-linkedin-dark.svg"><img src="assets/capa-linkedin-light.svg" align="top" alt="LinkedIn: Fale comigo por lá"></picture></a><a
+<a href="https://www.linkedin.com/in/felipecaetanobastos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-linkedin-dark.svg"><img src="assets/capa-linkedin-light.svg" align="top" alt="LinkedIn: Fale comigo por lá"></picture></a><a
 href="https://www.instagram.com/caetano_basto?jplx=NGJvcms5NmxwNDcz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-instagram-dark.svg"><img src="assets/capa-instagram-light.svg" align="top" alt="Instagram: @caetano_basto"></picture></a><a
 href="https://open.spotify.com/search/rich%20foreva%20Trefuego"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/capa-playlist-dark.svg"><img src="assets/capa-playlist-light.svg" align="top" alt="rich foreva: Trefuego, no Spotify"></picture></a>
 </p>
