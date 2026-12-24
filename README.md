@@ -1,3 +1,5 @@
+<p align="right"><a href="https://caetano0062.github.io/#nebulosa"><img src="assets/trocar-tema.svg" width="208" alt="Trocar tema: abrir o site na nebulosa"></a></p>
+
 <p><picture><source media="(max-width: 767px)" srcset="assets/abertura-cel-v2.svg" width="100%"><img src="assets/abertura-v2.svg" width="100%" align="top" alt="Felipe Caetano, @caetano0062. Engenheiro de Software · Dados · AWS · Analista de Sistemas e Dados WMS · Backend &amp; Cloud. Player: músicas da minha playlist."></picture></p>
 
 <h3><picture><source media="(max-width: 767px)" srcset="assets/secao-ficha-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/secao-ficha-med.svg" width="100%"><img src="assets/secao-ficha.svg" width="100%" align="top" alt="Ficha técnica"></picture></h3>
