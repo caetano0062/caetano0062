@@ -1,14 +1,15 @@
-<p><picture><source media="(max-width: 767px)" srcset="assets/abertura-cel.svg" width="100%"><img src="assets/abertura.svg" width="100%" align="top" alt="Felipe Caetano, @caetano0062. Analista de Sistemas WMS &amp; Dados · Backend &amp; Cloud. Player: postgresql · wms · backend."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="assets/abertura-cel-v2.svg" width="100%"><img src="assets/abertura-v2.svg" width="100%" align="top" alt="Felipe Caetano, @caetano0062. Engenheiro de Software · Dados · AWS · Analista de Sistemas e Dados WMS · Backend &amp; Cloud. Player: músicas da minha playlist."></picture></p>
 
 <h3><picture><source media="(max-width: 767px)" srcset="assets/secao-ficha-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/secao-ficha-med.svg" width="100%"><img src="assets/secao-ficha.svg" width="100%" align="top" alt="Ficha técnica"></picture></h3>
 
-<p><picture><source media="(max-width: 767px)" srcset="assets/ficha-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/ficha-med.svg" width="100%"><img src="assets/ficha.svg" width="100%" align="top" alt="Ficha técnica. nome: Felipe Caetano. atuacao: Analista de Sistemas WMS e Dados. empresa: Kaizen Solutions. cidade: Goiânia, GO. formacao: Engenharia de Software, UNIFAN. conclusao: 2027 (prevista). destaque: Top 50 na trilha de Inteligência Artificial Generativa (Jornada Tech AWS)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="assets/ficha-cel-v2.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/ficha-med-v2.svg" width="100%"><img src="assets/ficha-v2.svg" width="100%" align="top" alt="Ficha técnica. nome: Felipe Caetano. atuacao: Analista de Sistemas e Dados WMS. empresa: Kaizen Solutions. cidade: Goiânia, GO. formacao: Engenharia de Software, UNIFAN. conclusao: 2027 (prevista). destaque: Top 50 na trilha de Inteligência Artificial Generativa (Jornada Tech AWS)."></picture></p>
 
-<h3><picture><source media="(max-width: 767px)" srcset="assets/secao-experiencia-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/secao-experiencia-med.svg" width="100%"><img src="assets/secao-experiencia.svg" width="100%" align="top" alt="Experiência e certificados"></picture></h3>
+<h3><picture><source media="(max-width: 767px)" srcset="assets/secao-experiencia-cel-v2.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/secao-experiencia-med-v2.svg" width="100%"><img src="assets/secao-experiencia-v2.svg" width="100%" align="top" alt="Experiência e certificados"></picture></h3>
 
 <details>
-<summary><picture><source media="(max-width: 767px)" srcset="assets/cargo-kaizen-cel.svg" width="94.6%"><source media="(max-width: 1100px)" srcset="assets/cargo-kaizen-med.svg" width="96%"><img src="assets/cargo-kaizen.svg" width="98%" align="middle" alt="Analista de Sistemas WMS, Kaizen Solutions, nov 2025 até hoje"></picture></summary>
+<summary><picture><source media="(max-width: 767px)" srcset="assets/cargo-kaizen-cel-v2.svg" width="94.6%"><source media="(max-width: 1100px)" srcset="assets/cargo-kaizen-med-v2.svg" width="96%"><img src="assets/cargo-kaizen-v2.svg" width="98%" align="middle" alt="Analista de Sistemas e Dados WMS, Kaizen Solutions, nov 2025 até hoje"></picture></summary>
 <br>
+<p><picture><source media="(max-width: 767px)" srcset="assets/abre-kaizen-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/abre-kaizen-med.svg" width="100%"><img src="assets/abre-kaizen.svg" width="100%" align="top" alt="select * from experiencias where atuacao = 'Analista de Sistemas e Dados WMS'; → (1 row) Kaizen Solutions · nov 2025 até hoje"></picture></p>
 <p>Sou o elo entre o cliente, a operação do armazém e o desenvolvimento. Trabalho com <b>integrações entre ERP e WMS</b>, banco de dados e regras de negócio. Quando algo para, investigo no banco e no código, resolvo o que está ao meu alcance e, quando o sistema precisa mudar, escrevo o ticket com cenário, evidências e causa provável.</p>
 <p><b>O que eu faço</b></p>
 <ul>
@@ -76,8 +77,9 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 767px)" srcset="assets/cargo-aws-cel.svg" width="94.6%"><source media="(max-width: 1100px)" srcset="assets/cargo-aws-med.svg" width="96%"><img src="assets/cargo-aws.svg" width="98%" align="middle" alt="Trainee em IA generativa, Jornada Tech AWS, Santander Open Academy, mai a jul 2026"></picture></summary>
+<summary><picture><source media="(max-width: 767px)" srcset="assets/cargo-aws-cel-v2.svg" width="94.6%"><source media="(max-width: 1100px)" srcset="assets/cargo-aws-med-v2.svg" width="96%"><img src="assets/cargo-aws-v2.svg" width="98%" align="middle" alt="Trainee em IA generativa, Jornada Tech AWS, Santander Open Academy, mai a jul 2026"></picture></summary>
 <br>
+<p><picture><source media="(max-width: 767px)" srcset="assets/abre-aws-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/abre-aws-med.svg" width="100%"><img src="assets/abre-aws.svg" width="100%" align="top" alt="select * from experiencias where atuacao = 'Trainee em IA generativa'; → (1 row) Jornada Tech AWS · mai a jul 2026"></picture></p>
 <p>O <b>Santander Jornada Tech AWS</b> é um programa gratuito de formação em tecnologia do Santander com a Amazon Web Services. Ofereceu 50.000 bolsas para todo o Brasil, com duas trilhas on-line: IA generativa e computação em nuvem. Eu fiz a de <b>IA generativa</b>.</p>
 <p><b>Como funcionou</b></p>
 <ul>
@@ -114,8 +116,9 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 767px)" srcset="assets/cargo-fortbras-cel.svg" width="94.6%"><source media="(max-width: 1100px)" srcset="assets/cargo-fortbras-med.svg" width="96%"><img src="assets/cargo-fortbras.svg" width="98%" align="middle" alt="Analista de TI, Fortbras Autopeças, abr 2024 a nov 2025"></picture></summary>
+<summary><picture><source media="(max-width: 767px)" srcset="assets/cargo-fortbras-cel-v2.svg" width="94.6%"><source media="(max-width: 1100px)" srcset="assets/cargo-fortbras-med-v2.svg" width="96%"><img src="assets/cargo-fortbras-v2.svg" width="98%" align="middle" alt="Analista de TI, Fortbras Autopeças, abr 2024 a nov 2025"></picture></summary>
 <br>
+<p><picture><source media="(max-width: 767px)" srcset="assets/abre-fortbras-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/abre-fortbras-med.svg" width="100%"><img src="assets/abre-fortbras.svg" width="100%" align="top" alt="select * from experiencias where atuacao = 'Analista de TI'; → (1 row) Fortbras Autopeças · abr 2024 a nov 2025"></picture></p>
 <ul>
 <li>Infraestrutura de TI e análise de programas nos ERPs Protheus, Winthor e Phoenix</li>
 <li>Controle de usuários e permissões nos ERPs</li>
@@ -123,8 +126,9 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 767px)" srcset="assets/cargo-metacom-cel.svg" width="94.6%"><source media="(max-width: 1100px)" srcset="assets/cargo-metacom-med.svg" width="96%"><img src="assets/cargo-metacom.svg" width="98%" align="middle" alt="Cadista, Metacom Telecomunicações, ago 2021 a ago 2023"></picture></summary>
+<summary><picture><source media="(max-width: 767px)" srcset="assets/cargo-metacom-cel-v2.svg" width="94.6%"><source media="(max-width: 1100px)" srcset="assets/cargo-metacom-med-v2.svg" width="96%"><img src="assets/cargo-metacom-v2.svg" width="98%" align="middle" alt="Cadista, Metacom Telecomunicações, ago 2021 a ago 2023"></picture></summary>
 <br>
+<p><picture><source media="(max-width: 767px)" srcset="assets/abre-metacom-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/abre-metacom-med.svg" width="100%"><img src="assets/abre-metacom.svg" width="100%" align="top" alt="select * from experiencias where atuacao = 'Cadista'; → (1 row) Metacom Telecomunicações · ago 2021 a ago 2023"></picture></p>
 <ul>
 <li>Elaborei e executei projetos de telefonia no AutoCAD</li>
 <li>Mapeei os locais de atuação da equipe de frota para a instalação de redes telefônicas</li>
@@ -133,8 +137,9 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 767px)" srcset="assets/cargo-cursos-cel.svg" width="94.6%"><source media="(max-width: 1100px)" srcset="assets/cargo-cursos-med.svg" width="96%"><img src="assets/cargo-cursos.svg" width="98%" align="middle" alt="Cursos e certificados"></picture></summary>
+<summary><picture><source media="(max-width: 767px)" srcset="assets/cargo-cursos-cel-v2.svg" width="94.6%"><source media="(max-width: 1100px)" srcset="assets/cargo-cursos-med-v2.svg" width="96%"><img src="assets/cargo-cursos-v2.svg" width="98%" align="middle" alt="Cursos e certificados"></picture></summary>
 <br>
+<p><picture><source media="(max-width: 767px)" srcset="assets/abre-cursos-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/abre-cursos-med.svg" width="100%"><img src="assets/abre-cursos.svg" width="100%" align="top" alt="select * from cursos; → (14 rows)"></picture></p>
 <table>
 <tr><th align="left">Curso</th><th align="left">Emitido por</th><th align="left">Credencial</th></tr>
 <tr><td>AWS Cloud Practitioner Essentials</td><td>TIDWIT, jun 2026</td><td><a href="https://awstreinabrasil.ontidwit.com/badge?id=b916be10-5707-4331-b33d-40316e97fe3d">Ver credencial</a></td></tr>
@@ -168,4 +173,4 @@
 
 <h3><picture><source media="(max-width: 767px)" srcset="assets/secao-contato-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/secao-contato-med.svg" width="100%"><img src="assets/secao-contato.svg" width="100%" align="top" alt="Contato"></picture></h3>
 
-<p><a href="https://www.linkedin.com/in/felipecaetanobastos/"><picture><source media="(max-width: 767px)" srcset="assets/contato-linkedin-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/contato-linkedin-med.svg" width="100%"><img src="assets/contato-linkedin.svg" width="33.33%" align="top" alt="LinkedIn: Fale comigo por lá"></picture></a><a href="https://www.instagram.com/caetano_basto?jplx=NGJvcms5NmxwNDcz"><picture><source media="(max-width: 767px)" srcset="assets/contato-instagram-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/contato-instagram-med.svg" width="100%"><img src="assets/contato-instagram.svg" width="33.33%" align="top" alt="Instagram: @caetano_basto"></picture></a><a href="https://open.spotify.com/search/rich%20foreva%20Trefuego"><picture><source media="(max-width: 767px)" srcset="assets/contato-spotify-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/contato-spotify-med.svg" width="100%"><img src="assets/contato-spotify.svg" width="33.33%" align="top" alt="rich foreva: Trefuego, no Spotify"></picture></a></p>
+<p><a href="https://www.linkedin.com/in/felipecaetanobastos/"><picture><source media="(max-width: 767px)" srcset="assets/contato-linkedin-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/contato-linkedin-med.svg" width="100%"><img src="assets/contato-linkedin.svg" width="33.33%" align="top" alt="LinkedIn: Fale comigo por lá"></picture></a><a href="https://www.instagram.com/caetano_basto?jplx=NGJvcms5NmxwNDcz"><picture><source media="(max-width: 767px)" srcset="assets/contato-instagram-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/contato-instagram-med.svg" width="100%"><img src="assets/contato-instagram.svg" width="33.33%" align="top" alt="Instagram: @caetano_basto"></picture></a><a href="https://open.spotify.com/track/1e1JKLEDKP7hEQzJfNAgPl"><picture><source media="(max-width: 767px)" srcset="assets/contato-spotify-cel-v2.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/contato-spotify-med-v2.svg" width="100%"><img src="assets/contato-spotify-v2.svg" width="33.33%" align="top" alt="Magnolia: Playboi Carti"></picture></a></p>
