@@ -118,9 +118,9 @@
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 767px)" srcset="assets/cargo-fortbras-cel-v2.svg" width="94.6%"><source media="(max-width: 1100px)" srcset="assets/cargo-fortbras-med-v2.svg" width="96%"><img src="assets/cargo-fortbras-v2.svg" width="98%" align="middle" alt="Analista de TI, Fortbras Autopeças, abr 2024 a nov 2025"></picture></summary>
+<summary><picture><source media="(max-width: 767px)" srcset="assets/cargo-fortbras-cel-v3.svg" width="94.6%"><source media="(max-width: 1100px)" srcset="assets/cargo-fortbras-med-v3.svg" width="96%"><img src="assets/cargo-fortbras-v3.svg" width="98%" align="middle" alt="Analista de TI, Fortbras, abr 2024 a nov 2025"></picture></summary>
 <br>
-<p><picture><source media="(max-width: 767px)" srcset="assets/abre-fortbras-cel.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/abre-fortbras-med.svg" width="100%"><img src="assets/abre-fortbras.svg" width="100%" align="top" alt="select * from experiencias where atuacao = 'Analista de TI'; → (1 row) Fortbras Autopeças · abr 2024 a nov 2025"></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="assets/abre-fortbras-cel-v2.svg" width="100%"><source media="(max-width: 1100px)" srcset="assets/abre-fortbras-med-v2.svg" width="100%"><img src="assets/abre-fortbras-v2.svg" width="100%" align="top" alt="select * from experiencias where atuacao = 'Analista de TI'; → (1 row) Fortbras · abr 2024 a nov 2025"></picture></p>
 <ul>
 <li>Infraestrutura de TI e análise de programas nos ERPs Protheus, Winthor e Phoenix</li>
 <li>Controle de usuários e permissões nos ERPs</li>
